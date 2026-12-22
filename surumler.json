@@ -1,3 +1,4 @@
 {
-  "Android Emulator Merkezi": {"surum": "1.0.10", "dosya": "Android Emulator Merkezi Kurulum.exe", "notlar": "Dokunma ve USB izni sorunu duzeltildi"}
+  "Android Emulator Merkezi": {"surum": "1.0.10", "dosya": "Android Emulator Merkezi Kurulum.exe", "notlar": "Dokunma ve USB izni sorunu duzeltildi"},
+  "Kadir Browser TV": {"surum": "1.1.0", "dosya": "Kadir Browser TV.apk", "sha256": "ed3513bfa0ad980584966dc8364e755ef111d9c434210d063436f64f58a4a3cb", "notlar": "Video reklamlarını otomatik geçme eklendi"}
 }
